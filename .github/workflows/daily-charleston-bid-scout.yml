@@ -1,0 +1,25 @@
+name: Daily Charleston Bid Scout
+
+on:
+  schedule:
+    - cron: '0 11 * * *'  # 11:00 UTC daily (after SAM refresh)
+  workflow_dispatch:
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          pip install requests pandas
+          # pip install resend  # if using Resend
+      - name: Run Bid Scout
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          # Add other secrets as needed
+        run: python sam_bid_fetcher.py

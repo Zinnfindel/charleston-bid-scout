@@ -1,0 +1,24 @@
+[
+  {
+    "id": "charleston_gc_1",
+    "company": "Lowcountry Builders LLC",
+    "email": "bids@lowcountrybuilders.example",
+    "naics": ["236220", "238210", "238220"],
+    "states": ["SC"],
+    "cities": ["Charleston", "North Charleston", "Mount Pleasant"],
+    "keywords": ["renovation", "commercial", "residential", "mechanical", "electrical"],
+    "set_asides": ["SBA", "HUBZone"],
+    "active": true
+  },
+  {
+    "id": "charleston_trades_1",
+    "company": "Harbor HVAC & Plumbing",
+    "email": "info@harborhvac.example",
+    "naics": ["238220", "238210"],
+    "states": ["SC"],
+    "cities": ["Charleston"],
+    "keywords": ["HVAC", "plumbing", "chilled water", "repair"],
+    "set_asides": [],
+    "active": true
+  }
+]

@@ -1,57 +1,45 @@
 [
   {
-    "id": "ol_thompson",
-    "name": "O.L. Thompson Construction Co., Inc.",
-    "email": "info@oltc.com",
-    "naics": ["236220", "237310"],
-    "states": ["SC"],
-    "cities": ["Charleston", "North Charleston"],
-    "keywords": ["construction", "earthwork", "site", "commercial"],
-    "min_score": 6,
-    "notes": "Public contact from company site. Charleston-based."
-  },
-  {
-    "id": "csg_charleston",
-    "name": "Construction Services Group (CSG Charleston)",
-    "email": "contact@csgcharleston.com",
-    "naics": ["236220"],
+    "id": "holy_city_hvac",
+    "name": "Holy City Heating & Air",
+    "email": "info@holycityhvac.com",
+    "naics": ["238220"],
     "states": ["SC"],
     "cities": ["Charleston"],
-    "keywords": ["construction", "general contractor", "commercial", "veteran-owned"],
+    "keywords": ["hvac", "heating", "cooling", "air conditioning", "mechanical"],
     "min_score": 6,
-    "notes": "Veteran-owned GC, public contact@csgcharleston.com"
+    "notes": "Public business email from holycityhvac.com. SC License #M113404. Charleston, SC. Outreach recommended with clear opt-in."
   },
   {
-    "id": "five_star_hvac",
-    "name": "5 Star Charleston Heating & Air",
+    "id": "hvac_repair_charleston",
+    "name": "HVAC Repair Charleston / All Star Heating",
+    "email": "info@hvacrepaircharleston.com",
+    "naics": ["238220"],
+    "states": ["SC"],
+    "cities": ["Charleston", "Summerville"],
+    "keywords": ["hvac", "repair", "installation", "heating", "air"],
+    "min_score": 6,
+    "notes": "Public contact from hvacrepaircharleston.com. Phone (843) 824-0000."
+  },
+  {
+    "id": "5star_charleston",
+    "name": "5 Star Charleston",
     "email": "service@5starcharleston.com",
     "naics": ["238220"],
     "states": ["SC"],
     "cities": ["Charleston"],
-    "keywords": ["hvac", "heating", "cooling", "air conditioning"],
+    "keywords": ["hvac", "service", "repair"],
     "min_score": 6,
-    "notes": "Public service email from company contact page"
+    "notes": "Public email service@5starcharleston.com. Phone (843) 406-1700."
   },
   {
-    "id": "greenlee_construction",
-    "name": "Greenlee Construction",
-    "email": "info@greenlee-construction.com",
+    "id": "example_general_const",
+    "name": "Lowcountry Builders (example)",
+    "email": "bids@example-lowcountry.com",
     "naics": ["236220"],
     "states": ["SC"],
-    "cities": ["North Charleston", "Charleston"],
-    "keywords": ["construction", "general contractor", "commercial", "residential"],
-    "min_score": 6,
-    "notes": "Public info@ email"
-  },
-  {
-    "id": "canter_construction",
-    "name": "Canter Construction",
-    "email": "info@canterconstructionsc.com",
-    "naics": ["236220", "238"],
-    "states": ["SC"],
-    "cities": ["Charleston"],
-    "keywords": ["construction", "remodel", "residential"],
+    "keywords": ["construction", "renovation", "building"],
     "min_score": 5,
-    "notes": "Public email from directory"
+    "notes": "Placeholder — replace with real opted-in contractor."
   }
 ]

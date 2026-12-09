@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lowcountry_builders",
+    "name": "Lowcountry Builders LLC",
+    "email": "bids@example-lowcountry.com",
+    "naics": ["236220", "236210", "238910"],
+    "states": ["SC"],
+    "cities": ["Charleston", "North Charleston", "Mount Pleasant", "Summerville"],
+    "keywords": ["construction", "renovation", "commercial", "residential", "site work"],
+    "min_score": 5,
+    "notes": "Example Charleston-area general contractor"
+  },
+  {
+    "id": "coastal_hvac",
+    "name": "Coastal HVAC & Mechanical",
+    "email": "work@example-coastalhvac.com",
+    "naics": ["238220", "238210"],
+    "states": ["SC"],
+    "cities": ["Charleston"],
+    "keywords": ["hvac", "mechanical", "heating", "cooling", "air conditioning"],
+    "min_score": 6,
+    "notes": "Example HVAC contractor focused on Charleston"
+  }
+]

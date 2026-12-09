@@ -1,24 +1,57 @@
 [
   {
-    "id": "lowcountry_builders",
-    "name": "Lowcountry Builders LLC",
-    "email": "bids@example-lowcountry.com",
-    "naics": ["236220", "236210", "238910"],
+    "id": "ol_thompson",
+    "name": "O.L. Thompson Construction Co., Inc.",
+    "email": "info@oltc.com",
+    "naics": ["236220", "237310"],
     "states": ["SC"],
-    "cities": ["Charleston", "North Charleston", "Mount Pleasant", "Summerville"],
-    "keywords": ["construction", "renovation", "commercial", "residential", "site work"],
-    "min_score": 5,
-    "notes": "Example Charleston-area general contractor"
+    "cities": ["Charleston", "North Charleston"],
+    "keywords": ["construction", "earthwork", "site", "commercial"],
+    "min_score": 6,
+    "notes": "Public contact from company site. Charleston-based."
   },
   {
-    "id": "coastal_hvac",
-    "name": "Coastal HVAC & Mechanical",
-    "email": "work@example-coastalhvac.com",
-    "naics": ["238220", "238210"],
+    "id": "csg_charleston",
+    "name": "Construction Services Group (CSG Charleston)",
+    "email": "contact@csgcharleston.com",
+    "naics": ["236220"],
     "states": ["SC"],
     "cities": ["Charleston"],
-    "keywords": ["hvac", "mechanical", "heating", "cooling", "air conditioning"],
+    "keywords": ["construction", "general contractor", "commercial", "veteran-owned"],
     "min_score": 6,
-    "notes": "Example HVAC contractor focused on Charleston"
+    "notes": "Veteran-owned GC, public contact@csgcharleston.com"
+  },
+  {
+    "id": "five_star_hvac",
+    "name": "5 Star Charleston Heating & Air",
+    "email": "service@5starcharleston.com",
+    "naics": ["238220"],
+    "states": ["SC"],
+    "cities": ["Charleston"],
+    "keywords": ["hvac", "heating", "cooling", "air conditioning"],
+    "min_score": 6,
+    "notes": "Public service email from company contact page"
+  },
+  {
+    "id": "greenlee_construction",
+    "name": "Greenlee Construction",
+    "email": "info@greenlee-construction.com",
+    "naics": ["236220"],
+    "states": ["SC"],
+    "cities": ["North Charleston", "Charleston"],
+    "keywords": ["construction", "general contractor", "commercial", "residential"],
+    "min_score": 6,
+    "notes": "Public info@ email"
+  },
+  {
+    "id": "canter_construction",
+    "name": "Canter Construction",
+    "email": "info@canterconstructionsc.com",
+    "naics": ["236220", "238"],
+    "states": ["SC"],
+    "cities": ["Charleston"],
+    "keywords": ["construction", "remodel", "residential"],
+    "min_score": 5,
+    "notes": "Public email from directory"
   }
 ]
